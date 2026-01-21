@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Image Upload</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+<body>
+
+    <div class="container">
+        <div id="upload-screen" class="card">
+            <h2>Media Upload</h2>
+            <p>Select a high-quality image (Max 5MB)</p>
+            
+            <div class="drop-zone" id="drop-zone">
+                <span class="drop-zone__prompt">Drop file here or click to upload</span>
+                <input type="file" name="myFile" id="file-input" class="drop-zone__input" accept="image/*">
+                <div id="preview-container" class="hidden">
+                    <img src="" alt="Preview" id="image-preview">
+                </div>
+            </div>
+
+            <button id="upload-btn" class="btn disabled" disabled>Upload Image</button>
+        </div>
+
+        <div id="gallery-screen" class="card hidden">
+            <div class="success-icon">✓ DONE</div>
+            <h2>Upload Successful!</h2>
+            <div class="gallery-view">
+                <img src="" alt="Uploaded Image" id="final-image">
+            </div>
+            <button onclick="location.reload()" class="btn secondary">Upload Another</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
